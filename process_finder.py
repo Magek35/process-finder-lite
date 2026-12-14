@@ -13,7 +13,6 @@ import os
 
 import psutil
 
-
 # Процессы, которые нельзя завершать через эту программу
 PROTECTED_NAMES = {
     "systemd",
